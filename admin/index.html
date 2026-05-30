@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatPyme | Panel de administración</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark">CP</div>
+          <div>
+            <p class="brand-name">ChatPyme</p>
+            <p class="brand-tag">Administración del chatbot</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="../index.html">Inicio</a>
+          <a href="../propuesta.html">Propuesta</a>
+          <a href="../servicios.html">Servicios</a>
+          <a href="../planes.html">Planes</a>
+          <a href="../demo.html">Demo</a>
+        </nav>
+        <a class="btn btn-primary" href="../demo.html">Ir a demo</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container section-grid">
+          <div>
+            <span class="section-label">Panel de administración</span>
+            <h2>Interfaz para el administrador del chatbot</h2>
+            <p class="hero-text">
+              Cambia el texto, el horario, la ubicación, los servicios y el
+              WhatsApp sin escribir código. Los datos se guardan en el navegador
+              y se reusan en la demo del cliente.
+            </p>
+          </div>
+          <div class="preview-card">
+            <span class="badge">Vista previa</span>
+            <h2 id="previewBusinessName">Restaurante La Esquina</h2>
+            <p id="previewBusinessDesc">
+              Comidas típicas, domicilio local y atención personalizada.
+            </p>
+            <div class="info-row">
+              <strong>Horario:</strong>
+              <span id="previewHours">Lun a Sáb 8:00 - 21:00</span>
+            </div>
+            <div class="info-row">
+              <strong>Ubicación:</strong>
+              <span id="previewLocation">Calle 8 # 5-12, Ocaña</span>
+            </div>
+            <div class="info-row">
+              <strong>Servicios:</strong>
+              <span id="previewServices">Desayunos, almuerzos, domicilios</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="container demo-grid">
+          <div class="admin-panel">
+            <div class="admin-header">
+              <h3>Actualizar datos del negocio</h3>
+              <p>
+                Escribe la información que quieres que vea el cliente en el
+                chatbot.
+              </p>
+            </div>
+            <form id="adminForm" class="admin-form">
+              <label>
+                Nombre del negocio
+                <input type="text" id="businessName" required />
+              </label>
+              <label>
+                Descripción
+                <textarea id="businessDesc" rows="3" required></textarea>
+              </label>
+              <label>
+                Horario
+                <input type="text" id="businessHours" required />
+              </label>
+              <label>
+                Ubicación
+                <input type="text" id="businessLocation" required />
+              </label>
+              <label>
+                Servicios / productos
+                <textarea id="businessServices" rows="3" required></textarea>
+              </label>
+              <label>
+                Políticas
+                <textarea id="businessPolicies" rows="3" required></textarea>
+              </label>
+              <label>
+                WhatsApp de contacto
+                <input
+                  type="text"
+                  id="businessWhatsapp"
+                  placeholder="Ej: +57 300 000 0000"
+                />
+              </label>
+              <button type="submit" class="btn btn-primary">
+                Guardar cambios
+              </button>
+              <p id="adminStatus" class="admin-note"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>ChatPyme — Panel de administración</p>
+        <p>Datos compartidos con la demo de cliente</p>
+      </div>
+    </footer>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

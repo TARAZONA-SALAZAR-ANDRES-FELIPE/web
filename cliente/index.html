@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatPyme | Vista del cliente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark">CP</div>
+          <div>
+            <p class="brand-name">ChatPyme</p>
+            <p class="brand-tag">Interfaz del cliente</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="../index.html">Inicio</a>
+          <a href="../propuesta.html">Propuesta</a>
+          <a href="../servicios.html">Servicios</a>
+          <a href="../planes.html">Planes</a>
+          <a href="../demo.html">Demo</a>
+        </nav>
+        <a class="btn btn-primary" href="../admin/index.html">Ir al admin</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container section-grid">
+          <div>
+            <span class="section-label">Chat del cliente</span>
+            <h2>Esta es la vista que verá tu cliente</h2>
+            <p class="hero-text">
+              El cliente hace preguntas y recibe respuestas automáticas basadas
+              en la información que definas desde el panel de administración.
+            </p>
+          </div>
+          <div class="preview-card">
+            <span class="badge">Empresa</span>
+            <h2 id="previewBusinessName">Restaurante La Esquina</h2>
+            <p id="previewBusinessDesc">
+              Comidas típicas, domicilio local y atención personalizada.
+            </p>
+            <div class="info-row">
+              <strong>Horario:</strong>
+              <span id="previewHours">Lun a Sáb 8:00 - 21:00</span>
+            </div>
+            <div class="info-row">
+              <strong>Ubicación:</strong>
+              <span id="previewLocation">Calle 8 # 5-12, Ocaña</span>
+            </div>
+            <div class="info-row">
+              <strong>Servicios:</strong>
+              <span id="previewServices">Desayunos, almuerzos, domicilios</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="container demo-grid">
+          <div class="demo-panel">
+            <div class="chatbox">
+              <div class="chat-header">
+                <div>
+                  <strong>ChatPyme</strong>
+                  <span id="chatSubtitle">Responde con datos del negocio</span>
+                </div>
+              </div>
+              <div id="chatMessages" class="chat-messages"></div>
+              <form id="chatForm" class="chat-form">
+                <input
+                  type="text"
+                  id="chatInput"
+                  placeholder="Escribe una pregunta sobre el negocio..."
+                  autocomplete="off"
+                />
+                <button type="submit" class="btn btn-primary">Enviar</button>
+              </form>
+            </div>
+          </div>
+          <aside class="admin-panel">
+            <div class="admin-header">
+              <h3>Información pública</h3>
+              <p>
+                Los datos de este chat se cargan desde el panel del
+                administrador.
+              </p>
+            </div>
+            <div class="admin-form">
+              <p class="admin-note">
+                Recarga la página si actualizas el panel en otra pestaña para
+                ver los cambios.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>ChatPyme — Vista cliente</p>
+        <p>
+          La información del negocio se obtiene del panel de administración.
+        </p>
+      </div>
+    </footer>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/cliente.js"></script>
+  </body>
+</html>
